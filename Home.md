@@ -134,7 +134,7 @@ const styles = StyleSheet.create({
 **Bad**  🔴
 
 ```js
-const CarouselCard = ({
+const Card = ({
   width,
   height,
   isLast,
@@ -156,7 +156,7 @@ const CarouselCard = ({
   futureStoreStatus,
   openLabel,
   closedLabel
-}: CarouselCardProps): React.ReactElement => {
+}: CardProps): React.ReactElement => {
   
   return (
     <View style={[{ paddingHorizontal, height }, isLast ? { width: SCREEN_WIDTH } : { width }]}>
@@ -168,7 +168,7 @@ const CarouselCard = ({
 **Good**   ✅
 
 ```js
-const CarouselCard = (props: CarouselCardProps): React.ReactElement => {
+const Card = (props: CardProps): React.ReactElement => {
   
   return (
     <View style={[{ paddingHorizontal, height }, isLast ? { width: SCREEN_WIDTH } : { width }]}>
