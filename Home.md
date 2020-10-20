@@ -129,6 +129,59 @@ const styles = StyleSheet.create({
 
 ```
 
+### 4. 
+
+**Bad**  🔴
+
+```js
+const CarouselCard = ({
+  width,
+  height,
+  isLast,
+  paddingHorizontal,
+  availability,
+  distanceLabel,
+  hoursLabel,
+  storeName,
+  isSelected,
+  pinLetter,
+  futureLabel,
+  isOpen,
+  themeMode,
+  callButton,
+  mapButton,
+  storeDetailButton,
+  accessibilityLabelForIndex,
+  label,
+  futureStoreStatus,
+  openLabel,
+  closedLabel
+}: CarouselCardProps): React.ReactElement => {
+  
+  return (
+    <View style={[{ paddingHorizontal, height }, isLast ? { width: SCREEN_WIDTH } : { width }]}>
+    </View>
+  );
+};
+```
+
+**Good**   ✅
+
+```js
+const CarouselCard = (props: CarouselCardProps): React.ReactElement => {
+  
+  return (
+    <View style={[{ paddingHorizontal, height }, isLast ? { width: SCREEN_WIDTH } : { width }]}>
+    </View>
+  );
+};
+
+```
+
+
+
+
+
 
 
   
