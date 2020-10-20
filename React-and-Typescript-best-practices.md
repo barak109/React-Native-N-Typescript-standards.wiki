@@ -222,8 +222,6 @@ export const Card = (props) => {
     const [grandpaName, setGrandpaName] = useState<string>('');
     const [sisterName, setSisterName] = useState<string>('');
 
-(INITIAL_SELECTED_INDEX);
-
     return (
         <View/>
     );
