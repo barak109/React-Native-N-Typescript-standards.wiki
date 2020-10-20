@@ -179,7 +179,7 @@ const Card = (props: CardProps): React.ReactElement => {
 
 ```
 
-### 5. Don't put sub logic functions inside a component
+### 5. Don't create sub logic functions inside a component
 Components need to be clean and include only minimal and important stuff inside, like a tiny function of 'onPress' on something, all the other functions with logic or for rendering some view need to be outside the component (logic inside 'utils' and views inside 'components' folder).
 
 
@@ -192,7 +192,14 @@ React introduced the concept of [Hooks](https://reactjs.org/docs/hooks-intro.htm
 
 For benfits read [here](https://reactjs.org/docs/hooks-intro.html#motivation)
 
-7.
+### 7.Don't use multiple useState consts
+
+
+
+
+
+
+support [Link](https://reactjs.org/docs/hooks-faq.html#should-i-use-one-or-many-state-variables)
 
 
 
