@@ -180,7 +180,7 @@ const Card = (props: CardProps): React.ReactElement => {
 ```
 
 ### 5. Don't create sub logic functions inside a component
-Components need to be clean and include only minimal and important stuff inside, like a tiny function of 'onPress' on something, all the other functions with logic or for rendering some view need to be outside the component (logic inside 'utils' and views inside 'components' folder).
+Components need to be clean, and include only minimal and important stuff inside, like a tiny function of 'onPress' on something, all the other functions with logic or for rendering some view need to be outside the component (logic inside 'utils' and views inside 'components' folder).
 
 
 ## Hooks
@@ -193,6 +193,73 @@ React introduced the concept of [Hooks](https://reactjs.org/docs/hooks-intro.htm
 For benfits read [here](https://reactjs.org/docs/hooks-intro.html#motivation)
 
 ### 7.Don't use multiple useState consts
+
+
+**Bad**  🔴
+
+```js
+
+export const Card = (props) => {
+    const [city, setCity] = useState<string>('');
+    const [zipCode, setZipCode] = useState<string>('');
+    const [address, setAddress] = useState<string>('');
+    const [location, setLocation] = useState<string>('');
+    const [house, setHouse] = useState<string>('');
+    const [firstName, setFirstName] = useState<string>('');
+    const [lastName, setLastName] = useState<string>('');
+    const [age, setAge] = useState<string>('');
+    const [birth, setBirth] = useState<string>('');
+    const [gender, setGender] = useState<string>('');
+    const [country, setCountry] = useState<string>('');
+    const [state, setState] = useState<string>('');
+    const [phone, setPhone] = useState<string>('');
+    const [email, setEmail] = useState<string>('');
+    const [motherName, setMotherName] = useState<string>('');
+    const [fatherName, setFatherName] = useState<string>('');
+    const [grandpaName, setGrandpaName] = useState<string>('');
+    const [sisterName, setSisterName] = useState<string>('');
+
+(INITIAL_SELECTED_INDEX);
+
+    return (
+        <View/>
+    );
+};
+
+```
+
+**Good**   ✅
+
+```js
+
+export const Card = (props) => {
+    const [city, setCity] = useState<string>('');
+    const [zipCode, setZipCode] = useState<string>('');
+    const [address, setAddress] = useState<string>('');
+    const [location, setAddress] = useState<string>('');
+    const [house, setAddress] = useState<string>('');
+
+    const [firstName, setAddress] = useState<string>('');
+    const [lastName, setAddress] = useState<string>('');
+    const [age, setAddress] = useState<string>('');
+    const [birth, setAddress] = useState<string>('');
+    const [gender, setAddress] = useState<string>('');
+    const [country, setAddress] = useState<string>('');
+    const [state, setAddress] = useState<string>('');
+    const [phone, setAddress] = useState<string>('');
+    const [email, setAddress] = useState<string>('');
+    const [motherName, setAddress] = useState<string>('');
+    const [fatherName, setAddress] = useState<string>('');
+    const [grandpaName, setAddress] = useState<string>('');
+    const [sisterName, setAddress] = useState<string>('');
+
+(INITIAL_SELECTED_INDEX);
+
+    return (
+        <View/>
+    );
+};
+```
 
 
 
