@@ -179,8 +179,21 @@ const Card = (props: CardProps): React.ReactElement => {
 
 ```
 
+### 5. Don't put sub logic functions inside a component
+Components need to be clean and include only minimal and important stuff inside, like a tiny function of 'onPress' on something, all the other functions with logic or for rendering some view need to be outside the component (logic inside 'utils' and views inside 'components' folder).
 
 
+
+## Hooks
+
+
+### 6. Functional Components over Class Components
+
+React introduced the concept of [Hooks](https://reactjs.org/docs/hooks-intro.html) with version 16.8. React Hooks enable us to use state, lifecycle methods and other React features within a functional component. Previously, these were available only within class components.
+
+For benfits read [here](https://reactjs.org/docs/hooks-intro.html#motivation)
+
+7.
 
 
 
