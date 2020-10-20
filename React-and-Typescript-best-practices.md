@@ -183,7 +183,6 @@ const Card = (props: CardProps): React.ReactElement => {
 Components need to be clean and include only minimal and important stuff inside, like a tiny function of 'onPress' on something, all the other functions with logic or for rendering some view need to be outside the component (logic inside 'utils' and views inside 'components' folder).
 
 
-
 ## Hooks
 
 
