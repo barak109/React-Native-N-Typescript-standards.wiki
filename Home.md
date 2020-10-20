@@ -42,7 +42,7 @@ const Card = ({}: ): React.ReactElement => {
         );
       };
   
-      const infoText = () => {
+      const renderInfoText = () => {
         return (
           <Text maxFontSizeMultiplier={blabla} style={blabla}>
             <Text style={[styles.hoursLabelTextStyle, { color: Colors().SPECIAL_DARK_GREY }]}>
@@ -59,7 +59,7 @@ const Card = ({}: ): React.ReactElement => {
     <View style ={styles.cardStyle}>
     {renderCircle()}
     {renderHoursText()}
-    {infoText()}
+    {renderInfoText()}
     </View>
   };
 ```
