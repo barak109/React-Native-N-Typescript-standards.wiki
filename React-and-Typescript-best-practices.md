@@ -128,7 +128,9 @@ const styles = StyleSheet.create({
 
 ```
 
-### 4. 
+### 4. Don't destructuring big props
+
+When you have a lot of props to pass to a single component, don't destructuring
 
 **Bad**  🔴
 
