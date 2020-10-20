@@ -194,6 +194,9 @@ For benfits read [here](https://reactjs.org/docs/hooks-intro.html#motivation)
 
 ### 7.Don't use multiple useState consts
 
+It makes the code longer and you need to do multiple set_nameOfTheState whenever you need a change. 
+
+**A better solution is to split the state into multiple state variables based on which values tend to change together.**
 
 **Bad**  🔴
 
