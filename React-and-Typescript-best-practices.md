@@ -233,32 +233,15 @@ export const Card = (props) => {
 ```js
 
 export const Card = (props) => {
-    const [city, setCity] = useState<string>('');
-    const [zipCode, setZipCode] = useState<string>('');
-    const [address, setAddress] = useState<string>('');
-    const [location, setAddress] = useState<string>('');
-    const [house, setAddress] = useState<string>('');
-
-    const [firstName, setAddress] = useState<string>('');
-    const [lastName, setAddress] = useState<string>('');
-    const [age, setAddress] = useState<string>('');
-    const [birth, setAddress] = useState<string>('');
-    const [gender, setAddress] = useState<string>('');
-    const [country, setAddress] = useState<string>('');
-    const [state, setAddress] = useState<string>('');
-    const [phone, setAddress] = useState<string>('');
-    const [email, setAddress] = useState<string>('');
-    const [motherName, setAddress] = useState<string>('');
-    const [fatherName, setAddress] = useState<string>('');
-    const [grandpaName, setAddress] = useState<string>('');
-    const [sisterName, setAddress] = useState<string>('');
-
-(INITIAL_SELECTED_INDEX);
+    const [location, setLocation] = useState({ city: 0, zipCode: 0, address: 100, gps: 100,house:1 });
+    const [user, setUser] = useState({ firstName: 'fd', lastName: 'ds', age: 10, birth: '10.2.12',gender:1,country:'ds',state:'ds',phone:'05',email:'da' })
+    const [family, setFamily] = useState({ motherName: 'ds', fatherName: 'a', grandpaName: 'a', sisterName: 'd',house:1 });
 
     return (
         <View/>
     );
 };
+
 ```
 
 
