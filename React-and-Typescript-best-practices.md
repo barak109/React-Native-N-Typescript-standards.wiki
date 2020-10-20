@@ -234,10 +234,11 @@ export const Card = (props) => {
 ```js
 
 export const Card = (props) => {
-    const [location, setLocation] = useState({ city: 0, zipCode: 0, address: 100, gps: 100,house:1 });
-    const [user, setUser] = useState({ firstName: 'fd', lastName: 'ds', age: 10, birth: 
-    '10.2.12',gender:1,country:'ds',state:'ds',phone:'05',email:'da' })
-    const [family, setFamily] = useState({ motherName: 'ds', fatherName: 'a', grandpaName: 'a', sisterName: 'd',house:1 });
+   const [location, setLocation] = useState({ city: 0, zipCode: 0, address: 100, gps: 100,house:1 });
+   const [user, setUser] = useState({ firstName: 'fd', lastName: 'ds', age: 10, birth: 
+   '10.2.12',gender:1,country:'ds',state:'ds',phone:'05',email:'da' })
+   const [family, setFamily] = useState({ motherName: 'ds', fatherName: 'a',
+   grandpaName: 'a', sisterName: 'd',house:1 });
 
     return (
         <View/>
