@@ -254,8 +254,12 @@ React Redux now offers a set of hook APIs as an alternative to the existing conn
 These hooks were first added in v7.1.0.
 
 **Use:**
-**useSelector() instead mapStateToProps **
+
+**useSelector() instead mapStateToProps**
+
 **useDispatch() instead mapdispatchtoprops**
+
+
  
 For more information: [Redux Hooks](https://react-redux.js.org/api/hooks#usedispatch)
 
