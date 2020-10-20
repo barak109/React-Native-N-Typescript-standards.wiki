@@ -1,4 +1,3 @@
-# React and Typescript best practices
 
 ## React
 
