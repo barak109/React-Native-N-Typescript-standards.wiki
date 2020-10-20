@@ -13,7 +13,7 @@ As we all know, with React, it’s possible to have huge components that execute
 * It’s easier to update smaller components.
 * Bigger components have to perform harder and may be difficult to maintain.
 
-**Bad** 🔴
+**Bad**  🔴
 ```js
 const Card = ({}: ): React.ReactElement => {
    
@@ -65,7 +65,7 @@ const Card = ({}: ): React.ReactElement => {
 ```
 
 
-**Good** ✅
+**Good**  ✅
 ```js
 import Circle from './components/Circle'
 import HoursText from './components/HoursText'
