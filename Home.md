@@ -102,6 +102,33 @@ If there’s any small component used by a particular component only, it makes s
  -compName.tsx
 ```
 
+### 3. Put style in 'StyleSheet.create'
+
+**Bad**  🔴
+
+```js
+const Example = ({}): React.ReactElement => {
+   
+    return (
+    <View style ={{backgroundColor: 'red'}}>
+    </View>
+  );
+}
+```
+
+**Good**   ✅
+
+```js
+const Example = ({}): React.ReactElement => {
+  return <View style={styles.root}></View>;
+};
+
+const styles = StyleSheet.create({
+  root: { backgroundColor: 'red' },
+});
+
+```
+
 
 
   
