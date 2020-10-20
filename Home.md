@@ -1,4 +1,4 @@
-# React-N-Typescript-best-practices
+# React and Typescript best practices
 
 ## React
 
