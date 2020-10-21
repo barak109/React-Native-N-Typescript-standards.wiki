@@ -1,6 +1,6 @@
 
 
-### Keep components small and function-specific 🤏
+### 1. Keep components small and function-specific 🤏
 
 As we all know, with React, it’s possible to have huge components that execute a number of tasks. But a better way to design components is to keep them small. Ideally, a single component should render a specific bit of your page or modify a particular behavior. There are many advantages to this:
 
@@ -84,7 +84,7 @@ const Card = ({}: ): React.ReactElement => {
 
 
 
-### File organization - All files related to any one component should be in a single folder
+### 2. File organization - All files related to any one component should be in a single folder
 
 If there’s any small component used by a particular component only, it makes sense to keep these smaller components all together within that component folder. The hierarchy will then be easy to understand – large components have their own folder and all their smaller parts are split into sub-folders. This way, you can easily extract code to any other project or even modify the code whenever you want.
 
@@ -111,7 +111,7 @@ If you have multiple consts with a lot of logic, create a utils folder and add i
 ||-CompName.tsx
 ```
 
-### Put style in 'StyleSheet.create'
+### 3. Put style in 'StyleSheet.create'
 
 * One property can be inline, others need to be in 'StyleSheet.create'
 
@@ -140,7 +140,7 @@ const styles = StyleSheet.create({
 
 ```
 
-### Don't destructuring big props
+### 4. Don't destructuring big props
 
 When you have a lot of props to pass to a single component, don't destructuring
 
@@ -194,13 +194,13 @@ const Card = (props: CardProps): React.ReactElement => {
 ## Hooks
 
 
-### Functional Components over Class Components
+### 5. Functional Components over Class Components
 
 React introduced the concept of [Hooks](https://reactjs.org/docs/hooks-intro.html) with version 16.8. React Hooks enable us to use state, lifecycle methods and other React features within a functional component. Previously, these were available only within class components.
 
 For benfits read [here](https://reactjs.org/docs/hooks-intro.html#motivation)
 
-### Don't use multiple useState consts
+### 6. Don't use multiple useState consts
 
 It makes the code longer and you need to do multiple set_nameOfTheState whenever you need a change. 
 
@@ -256,7 +256,7 @@ export const Card = (props) => {
 
 Support [Link](https://reactjs.org/docs/hooks-faq.html#should-i-use-one-or-many-state-variables)
 
-### Redux with hooks
+### 7. Redux with hooks
 React Redux now offers a set of hook APIs as an alternative to the existing connect() Higher Order Component. These APIs allow you to subscribe to the Redux store and dispatch actions, without having to wrap your components in connect().
 
 These hooks were first added in v7.1.0.
