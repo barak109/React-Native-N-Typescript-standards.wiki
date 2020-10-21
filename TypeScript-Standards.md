@@ -253,7 +253,8 @@ const foo: string = "hello";
 > Reasons: It's easier to read. It's used by the TypeScript team. Makes easier to know something is an array as the mind is trained to detect `[]`.
 
 ## Filename
-Name files with `camelCase`. E.g. `accordion.tsx`, `myControl.tsx`, `utils.ts`, `map.ts` etc.
+Name files with .tsx need to be `CamelCase`. E.g. `Accordion.tsx`, `MyControl.tsx`,
+Name files with .ts need to be `camelCase`. E.g.  `utils.ts`, `map.ts` etc.
 
 > Reason: Conventional across many JS teams.
 
