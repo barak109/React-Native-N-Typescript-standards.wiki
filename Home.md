@@ -14,5 +14,5 @@ So if you want your team to code like this guy, set and follow conventions.
 
 ## Table of Contents
 * [React Native](https://github.com/barak109/React-Native-N-Typescript-standards/wiki/React-Native-and-Typescript-standards) 
-*
+* [TypeScript](https://github.com/barak109/React-Native-N-Typescript-standards/wiki/TypeScript)
 
