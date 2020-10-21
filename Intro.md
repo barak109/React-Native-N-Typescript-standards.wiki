@@ -4,7 +4,7 @@ I like to keep my codebases manageable for not only me (the one who wrote it), b
 
 
 ## Table of Contents
-* [React Native](https://github.com/barak109/React-Native-N-Typescript-standards/wiki/React-Native-and-Typescript-standards) 
+* [React Native](https://github.com/barak109/React-Native-N-Typescript-standards/wiki/React-Native-Standards) 
 * [TypeScript](https://github.com/barak109/React-Native-N-Typescript-standards/wiki/TypeScript-Standards)
 
 
