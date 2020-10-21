@@ -50,8 +50,8 @@ Formatting your code is very helpful for readability. When working in teams, it 
 
 
 ## Line Length
-  - Lines must not be longer than 140 characters.
-  - When a statement runs over 140 characters on a line, it should be broken up, ideally after a comma or operator.
+  - Lines must not be longer than 120 characters.
+  - When a statement runs over 120 characters on a line, it should be broken up, ideally after a comma or operator.
 
 
 ## Variable and Function
