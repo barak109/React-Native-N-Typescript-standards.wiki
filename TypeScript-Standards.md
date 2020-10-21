@@ -8,7 +8,6 @@ Key Sections:
 * [Namespace](#namespace)
 * [Enum](#enum)
 * [`null` vs. `undefined`](#null-vs-undefined)
-* [Formatting](#formatting)
 * [Single vs. Double Quotes](#quotes)
 * [Tabs vs. Spaces](#spaces)
 * [Use semicolons](#semicolons)
@@ -211,16 +210,6 @@ if (error !== null) // does not rule out undefined
 if (error != null) // rules out both null and undefined
 ```
 
-## Formatting
-The TypeScript compiler ships with a very nice formatting language service. Whatever output it gives by default is good enough to reduce the cognitive overload on the team.
-
-Use [`tsfmt`](https://github.com/vvakame/typescript-formatter) to automatically format your code on the command line. Also, your IDE (atom/vscode/vs/sublime) already has formatting support built-in.
-
-Examples:
-```ts
-// Space before type i.e. foo:<space>string
-const foo: string = "hello";
-```
 
 ## Quotes
 
