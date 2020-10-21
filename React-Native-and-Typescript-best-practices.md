@@ -1,5 +1,5 @@
 
-## React
+## React Native
 
 ### 1. Keep components small and function-specific 🤏
 
@@ -259,8 +259,6 @@ These hooks were first added in v7.1.0.
 
 **useDispatch() instead mapdispatchtoprops**
 
-
- 
 For more information: [Redux Hooks](https://react-redux.js.org/api/hooks#usedispatch)
 
 
