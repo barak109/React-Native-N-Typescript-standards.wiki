@@ -1,4 +1,3 @@
-## React Native
 
 ### 1. Keep components small and function-specific 🤏
 
