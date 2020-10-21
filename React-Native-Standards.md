@@ -256,7 +256,7 @@ export const Card = (props) => {
 
 Support [Link](https://reactjs.org/docs/hooks-faq.html#should-i-use-one-or-many-state-variables)
 
-### 7. Redux with hooks
+### 7. Redux with Hooks
 React Redux now offers a set of hook APIs as an alternative to the existing connect() Higher Order Component. These APIs allow you to subscribe to the Redux store and dispatch actions, without having to wrap your components in connect().
 
 These hooks were first added in v7.1.0.
