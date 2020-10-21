@@ -40,7 +40,7 @@ Formatting your code is very helpful for readability. When working in teams, it 
   - Prettier: https://github.com/prettier/prettier
 
 
-### Todo and XXX
+## Todo and XXX
 
 `TODO` and `XXX` annotations help you quickly find things that need to be fixed/implemented.
 
