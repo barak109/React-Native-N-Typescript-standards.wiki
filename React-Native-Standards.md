@@ -88,8 +88,8 @@ const Card = ({}: ): React.ReactElement => {
 
 If there’s any small component used by a particular component only, it makes sense to keep these smaller components all together within that component folder. The hierarchy will then be easy to understand – large components have their own folder and all their smaller parts are split into sub-folders. This way, you can easily extract code to any other project or even modify the code whenever you want.
 
-* If you have component of 'Card' and you use in it only one interface(Props interface) put the interface inside Card.tsx file.
-If you have more than one(interface or enums), create a types folder and add it there.
+* If you have component of 'Card' and you use inside it only one interface(Props interface) put the interface inside Card.tsx file.
+If you have more than one(interface or enum), create a types folder and add it there.
 
 ```
 -compName(folder)
