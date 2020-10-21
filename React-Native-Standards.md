@@ -92,12 +92,12 @@ If there’s any small component used by a particular component only, it makes s
 If you have more than one(interface or enum), create a types folder and add it there.
 
 ```
--compName(folder)
- -componentes(folder)
-  -smallcomp(folder)
-   -__tests__(folder)
-   -SmallSmallcomp.tsx
-   -utils(Optional folder)
+|-compName(folder)
+|| -componentes(folder)
+|||  -smallcomp(folder)
+||   -__tests__(folder)
+||   -SmallSmallcomp.tsx
+||   -utils(Optional folder)
     -consts.ts
     -logic.ts
    -types(optional folder)
