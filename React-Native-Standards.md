@@ -98,12 +98,12 @@ If you have more than one(interface or enum), create a types folder and add it t
 ||   -__tests__(folder)
 ||   -SmallSmallcomp.tsx
 ||   -utils(Optional folder)
-    -consts.ts
-    -logic.ts
-   -types(optional folder)
-    -enums.ts(optional)
-    -index.d.ts(interfaces)
- -CompName.tsx
+||    -consts.ts
+||    -logic.ts
+||   -types(optional folder)
+||    -enums.ts(optional)
+||    -index.d.ts(interfaces)
+|| -CompName.tsx
 ```
 
 ### 3. Put style in 'StyleSheet.create'
