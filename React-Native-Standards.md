@@ -94,7 +94,7 @@ If you have more than one(interface or enum), create a types folder and add it t
 * utils folder - If you have a component of 'Card' and you use inside it only short logic conts parameters(functions) you can put it inside Card.tsx file.
 If you have multiple consts with a lot of logic, create a utils folder and add it there.
 
-*[bit](https://bit.dev/) friendly.
+* [bit](https://bit.dev/) friendly.
 
 ```
 |-compName(folder)
