@@ -12,3 +12,7 @@ So if you want your team to code like this guy, set and follow conventions.
   <img src="https://www.reactnative.guide/assets/images/6/6.0/convention.gif" />
 </p>
 
+## Table of Contents
+* [React Native](https://github.com/barak109/React-Native-N-Typescript-standards/wiki/React-Native-and-Typescript-standards) 
+*
+
