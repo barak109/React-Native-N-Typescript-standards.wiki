@@ -3,6 +3,17 @@ We all want to have codebases that are easy to maintain, so we start out with th
 I like to keep my codebases manageable for not only me (the one who wrote it), but also my teammates, future maintainers, and myself in 6 months. I think we can all agree that this is a great ideal that we should strive for in our codebases. There are a lot of different tools and techniques at our disposal to accomplish this, and I think the best way to achieve it is to make common standards for the team.
 
 
+
+<p align="center">
+So if you want your team to code like this guy, set and follow conventions.
+</p>
+
+<p align="center">
+  <img src="https://www.reactnative.guide/assets/images/6/6.0/convention.gif" />
+</p>
+
+
+
 ## React Native
 
 ### 1. Keep components small and function-specific 🤏
