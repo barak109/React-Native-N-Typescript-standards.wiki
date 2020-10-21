@@ -1,6 +1,5 @@
 
 
-
 ### 1. Keep components small and function-specific 🤏
 
 As we all know, with React, it’s possible to have huge components that execute a number of tasks. But a better way to design components is to keep them small. Ideally, a single component should render a specific bit of your page or modify a particular behavior. There are many advantages to this:
@@ -89,16 +88,22 @@ const Card = ({}: ): React.ReactElement => {
 
 If there’s any small component used by a particular component only, it makes sense to keep these smaller components all together within that component folder. The hierarchy will then be easy to understand – large components have their own folder and all their smaller parts are split into sub-folders. This way, you can easily extract code to any other project or even modify the code whenever you want.
 
+* If you have component of 'Card' and you use in it only one interface(Props interface) put the interface inside Card.tsx file.
+If you have more than one(interface or enums), create a types folder and add it there.
+
 ```
 -compName(folder)
- -tests(folder)
  -componentes(folder)
-  -smallcomp0(folder)
-   -smallSmallcomp.tsx
-  -smallcomp1.tsx
-  -smallcomp2.tsx
- -utils(folder)
- -compName.tsx
+  -smallcomp(folder)
+   -__tests__(folder)
+   -SmallSmallcomp.tsx
+   -utils(Optional folder)
+    -consts.ts
+    -logic.ts
+   -types(optional folder)
+    -enums.ts(optional)
+    -index.d.ts(interfaces)
+ -CompName.tsx
 ```
 
 ### 3. Put style in 'StyleSheet.create'
