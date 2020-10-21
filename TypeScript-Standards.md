@@ -1,6 +1,10 @@
 
 Key Sections:
 
+* [TSLint](#tslint)
+* [Prettier](#prettier)
+* [Todo and XXX](#todo-and-xxx)
+* [Line Length](#line-length)
 * [Variable](#variable-and-function)
 * [Class](#class)
 * [Interface](#interface)
@@ -14,6 +18,41 @@ Key Sections:
 * [Annotate Arrays as `Type[]`](#array)
 * [File Names](#filename)
 * [`type` vs `interface`](#type-vs-interface)
+
+## TSLint
+
+  - Always use a Linter
+
+Linting your code is very helpful for preventing minor issues that can escape the eye during development. We use TSLint (written by Palantir) for our linter.
+
+  - TSLint: https://github.com/palantir/tslint
+  - Our [tslint.json](https://github.com/Platypi/style_typescript/blob/master/tslint.json)
+  - Use `tslint-microsoft-contrib` (included in our tslint.json)
+
+**[top](#table-of-contents)**
+
+## Prettier
+
+  - Always use a formatter
+
+Formatting your code is very helpful for readability. When working in teams, it is nice to be able to look at code that is in the same format across the entire application.
+
+  - Prettier: https://github.com/prettier/prettier
+
+
+### Todo and XXX
+
+`TODO` and `XXX` annotations help you quickly find things that need to be fixed/implemented.
+
+  - Use `// TODO:` to annotate solutions that need to be implemented.
+  - Use `// XXX:` to annotate problems the need to be fixed.
+  - It is best to write code that doesn't need `TODO` and `XXX` annotations, but sometimes it is unavoidable.
+
+
+## Line Length
+  - Lines must not be longer than 140 characters.
+  - When a statement runs over 140 characters on a line, it should be broken up, ideally after a comma or operator.
+
 
 ## Variable and Function
 * Use `camelCase` for variable and function names
