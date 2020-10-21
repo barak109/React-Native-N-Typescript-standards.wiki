@@ -121,7 +121,7 @@ If you have multiple consts with a lot of logic, create a utils folder and add i
 const Example = ({}): React.ReactElement => {
    
     return (
-    <View style ={{backgroundColor: 'red', alignItems: 'center', justifyContent: 'space-between', width: 50, height: 200}}>
+    <View style ={{alignItems: 'center', justifyContent: 'space-between', width: 50, height: 200}}>
     </View>
   );
 }
@@ -135,14 +135,12 @@ const Example = ({}): React.ReactElement => {
 };
 
 const styles = StyleSheet.create({
-  root: 
-   { 
-     backgroundColor: 'red', 
-     alignItems: 'center',
-     justifyContent: 'space-between',
-     width: 50,
-     height: 200 
-   },
+  root: {
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    width: 50,
+    height: 200
+  },
 });
 
 ```
