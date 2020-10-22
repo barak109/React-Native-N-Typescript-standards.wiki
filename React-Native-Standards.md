@@ -101,7 +101,7 @@ If you have multiple consts with a lot of logic, create a utils folder and add i
 ||-componentes(folder)
 |||-smallcomp(folder)
 ||||-__tests__(folder)
-||||-SmallSmallcomp.tsx
+||||-Smallcomp.tsx
 ||||-utils(Optional folder)
 |||||-consts.ts
 |||||-logic.ts
