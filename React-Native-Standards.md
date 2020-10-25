@@ -113,7 +113,7 @@ If you have multiple consts with a lot of logic, create a utils folder and add i
 
 ### 3. Put style in 'StyleSheet.create'
 
-* One property can be inline, others need to be in 'StyleSheet.create'
+* One property can be inline, multiple properties need to be in 'StyleSheet.create'
 
 **Bad**  🔴
 
