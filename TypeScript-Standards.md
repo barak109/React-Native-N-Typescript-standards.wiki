@@ -45,7 +45,7 @@ Formatting your code is very helpful for readability. When working in teams, it 
 `TODO` and `XXX` annotations help you quickly find things that need to be fixed/implemented.
 
   - Use `// TODO:` to annotate solutions that need to be implemented.
-  - Use `// XXX:` to annotate problems the need to be fixed.
+  - Use `// XXX:` to annotate problems that need to be fixed.
   - It is best to write code that doesn't need `TODO` and `XXX` annotations, but sometimes it is unavoidable.
 
 
@@ -255,12 +255,6 @@ if (error != null) // rules out both null and undefined
 * Prefer single quotes (`'`) unless escaping.
 
 > Reason: More JavaScript teams do this (e.g. [airbnb](https://github.com/airbnb/javascript), [standard](https://github.com/feross/standard), [npm](https://github.com/npm/npm), [node](https://github.com/nodejs/node), [google/angular](https://github.com/angular/angular/), [facebook/react](https://github.com/facebook/react)). It's easier to type (no shift needed on most keyboards). [Prettier team recommends single quotes as well](https://github.com/prettier/prettier/issues/1105)
-
-> Double quotes are not without merit: Allows easier copy paste of objects into JSON. Allows people to use other languages to work without changing their quote character. Allows you to use apostrophes e.g. `He's not going.`. But I'd rather not deviate from where the JS Community is fairly decided.
-
-* When you can't use double quotes, try using back ticks (\`).
-
-> Reason: These generally represent the intent of complex enough strings.
 
 ## Spaces
 
