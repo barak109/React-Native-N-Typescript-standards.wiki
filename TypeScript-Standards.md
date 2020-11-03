@@ -203,17 +203,6 @@ let foo = { x: 123, y: undefined };
 let foo: { x: number, y?: number } = { x:123 };
 ```
 
-* Use `undefined` in general (do consider returning an object like `{valid:boolean, value?:Foo}` instead)
-
-**Bad**
-```ts
-return null;
-```
-**Good**
-```ts
-return undefined;
-```
-
 * Use `null` where it's a part of the API or conventional
 
 > Reason: It is conventional in Node.js e.g. `error` is `null` for NodeBack style callbacks.
