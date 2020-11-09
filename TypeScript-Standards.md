@@ -281,12 +281,12 @@ Name files with .ts need to be `camelCase`. E.g.  `utils.ts`, `map.ts` etc.
 type Props = DeviceProps & DispatchProps & NavigationProps<{}>
 
 ```
-* Use `interface` when you want **implements** e.g.
+* Use `interface` when you want **implements** e.g. **Props**
 
 ```
 interface Props {
   foo: string;
 }
 
-const SomeComponent = ({ data, themeMode, showDivider }: **Props**): React.ReactElement => {
+const SomeComponent = ({ data, themeMode, showDivider }: Props ): React.ReactElement => {
 ```
