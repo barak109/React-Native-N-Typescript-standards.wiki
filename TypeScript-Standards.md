@@ -163,11 +163,15 @@ namespace Foo {
 **Bad**
 ```ts
 enum color {
+ RED,
+ BLUE
 }
 ```
 **Good**
 ```ts
 enum Color {
+  RED = 'RED',
+  BLUE = 'BLUE'
 }
 ```
 
@@ -271,22 +275,18 @@ Name files with .ts need to be `camelCase`. E.g.  `utils.ts`, `map.ts` etc.
 
 ## type vs. interface
 
-* Use `type` when you *might* need a union or intersection:
+* Use `type` when you need a union or intersection:
 
 ```
-type Foo = number | { someProperty: number }
-```
-* Use `interface` when you want `extends` or `implements` e.g.
+type Props = DeviceProps & DispatchProps & NavigationProps<{}>
 
 ```
-interface Foo {
+* Use `interface` when you want **implements** e.g.
+
+```
+interface Props {
   foo: string;
 }
-interface FooBar extends Foo {
-  bar: string;
-}
-class X implements FooBar {
-  foo: string;
-  bar: string;
-}
+
+const SomeComponent = ({ data, themeMode, showDivider }: **Props**): React.ReactElement => {
 ```
