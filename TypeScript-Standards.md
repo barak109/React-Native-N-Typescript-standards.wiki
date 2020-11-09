@@ -288,5 +288,5 @@ interface Props {
   foo: string;
 }
 
-const SomeComponent = ({ data, themeMode, showDivider }: Props ): React.ReactElement => {
+const SomeComponent = ({ foo }: Props ): React.ReactElement => {
 ```
