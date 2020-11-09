@@ -251,8 +251,10 @@ if (error != null) // rules out both null and undefined
 
 Combine strings like this:
 
+```
 const s1 = 'David';
 const summary = `${s1} walk`;
+```
 
 ## Spaces
 
