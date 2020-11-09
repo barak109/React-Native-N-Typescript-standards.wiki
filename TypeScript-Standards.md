@@ -1,7 +1,7 @@
 
 Key Sections:
 
-* [TSLint](#tslint)
+* [ESLint](#eslint)
 * [Prettier](#prettier)
 * [Todo and XXX](#todo-and-xxx)
 * [Line Length](#line-length)
@@ -19,7 +19,7 @@ Key Sections:
 * [File Names](#filename)
 * [`type` vs `interface`](#type-vs-interface)
 
-## TSLint
+## ESLint
 
   - Always use a Linter
 
@@ -50,8 +50,8 @@ Formatting your code is very helpful for readability. When working in teams, it 
 
 
 ## Line Length
-  - Lines must not be longer than 120 characters.
-  - When a statement runs over 120 characters on a line, it should be broken up, ideally after a comma or operator.
+  - Lines must not be longer than 180 characters.
+  - When a statement runs over 180 characters on a line, it should be broken up, ideally after a comma or operator.
 
 
 ## Variable and Function
