@@ -249,6 +249,11 @@ if (error != null) // rules out both null and undefined
 
 > Reason: More JavaScript teams do this (e.g. [airbnb](https://github.com/airbnb/javascript), [standard](https://github.com/feross/standard), [npm](https://github.com/npm/npm), [node](https://github.com/nodejs/node), [google/angular](https://github.com/angular/angular/), [facebook/react](https://github.com/facebook/react)). It's easier to type (no shift needed on most keyboards). [Prettier team recommends single quotes as well](https://github.com/prettier/prettier/issues/1105)
 
+Combine strings like this:
+
+const s1 = 'David';
+const summary = `${s1} walk`;
+
 ## Spaces
 
 * Use `2` spaces. Not tabs.
