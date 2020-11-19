@@ -285,7 +285,7 @@ Name files with .ts need to be `camelCase`. E.g.  `utils.ts`, `map.ts` etc.
 type Props = DeviceProps & DispatchProps & NavigationProps<{}>
 
 ```
-* Use `interface`  e.g. **Props**
+* Use `interface`  called **Props** if it doesn't export 
 
 ```
 interface Props {
