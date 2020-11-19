@@ -25,9 +25,6 @@ Key Sections:
 
 Linting your code is very helpful for preventing minor issues that can escape the eye during development. We use TSLint (written by Palantir) for our linter.
 
-  - TSLint: https://github.com/palantir/tslint
-  - Our [tslint.json](https://github.com/Platypi/style_typescript/blob/master/tslint.json)
-  - Use `tslint-microsoft-contrib` (included in our tslint.json)
 
 **[top](#table-of-contents)**
 
