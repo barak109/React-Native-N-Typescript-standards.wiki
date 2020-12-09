@@ -46,9 +46,9 @@ Formatting your code is very helpful for readability. When working in teams, it 
   - It is best to write code that doesn't need `TODO` and `XXX` annotations, but sometimes it is unavoidable.
 
 
-## Line Length - as sonar
-  - Lines must not be longer than as sonar.
-  - When a statement runs over as sonar on a line, it should be broken up, ideally after a comma or operator.
+## Line Length -
+  - Lines must not be longer than 180.
+  - When a statement runs over 180 lines, it should be broken up, ideally after a comma or operator.
 
 
 ## Variable and Function
