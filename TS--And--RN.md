@@ -97,6 +97,17 @@ const { goodMorning, goodAfternoon, goodEvening, goodNight } = translate('welcom
 
  <br />
 
+•  Core business logic should be in the BE
+
+ <br />
+
+• Component logic will be in other file and not in the component file, for example WelcomeCenter.tsx the logic will be in WelcomeCenterLogic.ts
+
+ <br />
+
+• Short PR's
+
+ <br />
 
 
 
