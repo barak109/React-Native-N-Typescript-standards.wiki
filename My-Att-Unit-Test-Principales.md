@@ -2,6 +2,7 @@
 
 # 1. Test files will be in __tests__ folder and mock files will be in __mocks__ folder
 
+
   Ex: 
 
         -card
@@ -15,6 +16,7 @@
 
 
 # 2. Tests and mocks files will be in the same folder as the component 
+
 
 
 **Bad**  🔴
