@@ -42,5 +42,7 @@ Ex:
 const { language } = useSelector((state: RootState) => state?.globalStateReducer?.globalState);
 ```
 
+# 3. Interfaces 
+•	Do not add interfaces in existing components files or services, add interfaces into dedicated files into features folder or in @models if it is a general type used by many features
 
 
