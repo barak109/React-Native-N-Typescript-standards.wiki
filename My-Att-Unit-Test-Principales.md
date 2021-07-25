@@ -44,3 +44,23 @@
                           - Button.test.tsx
            |
              - Button.tsx
+
+
+
+# 3. New tests will be written only with [React Native Testing Library](https://testing-library.com/docs/react-native-testing-library/intro/)
+`
+`
+Even if the existing file contains enzyme tests, invest the time to write new tests with testing library
+`
+`
+
+
+# 4. Use “it” and start with Should( if you can)
+`
+`
+
+ Use “it” rather than “test” and try to start it with "Should" - 
+  correct sentence start with it(“Should……”, ()=> ……
+
+`
+`
