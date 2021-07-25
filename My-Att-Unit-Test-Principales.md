@@ -1,6 +1,6 @@
 
 
-# 1. Test files will be in __tests__ folder and mock files will be in __mocks__ folder
+# 1. Tests files will be in __tests__ folder and mock files will be in __mocks__ folder
 
 
   Ex: 
