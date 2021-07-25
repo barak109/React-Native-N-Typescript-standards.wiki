@@ -77,9 +77,25 @@ const { language } = useSelector((state: RootState) => state?.globalStateReducer
 
 const getPartOfDay = (): **string** => {... return "morning"}
 
+ <br />
+
+•  Generic components always will be in the top components folder, and make sure they don't tie the component to a specific feature. 
 
  <br />
 
+•  For fallback labels use our i18n mechanism and there you need to include support with EN and ES.
+
+ <br />
+
+Ex:
+
+ <br />
+
+```
+const { goodMorning, goodAfternoon, goodEvening, goodNight } = translate('welcomeCenter');
+```
+
+ <br />
 
 
 
