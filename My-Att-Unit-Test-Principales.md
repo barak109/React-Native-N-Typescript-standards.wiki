@@ -11,8 +11,21 @@
            |
              - Card.tsx
 
-2. Test files will be in the same folder as the component 
-  Ex: 
+2. Tests and mocks files will be in the same folder as the component 
+
+**Bad**  🔴
+
+        -__tests__
+                          - Card.test.tsx
+                          - Button.test.tsx
+
+        -card
+             - Card.tsx
+        -button
+             - Button.tsx
+
+
+**Good**  ✅
 
         -card
              - __tests__
