@@ -20,3 +20,27 @@ BLACK_BUTTON_BORDER_FOR_INSURANCE
 ```
 LIGHT_BLACK
 ```
+
+# 2. Redux
+  
+  - Don't use direct access to store.getState() inside components, use useSelector.
+
+Ex:
+ <br />
+
+**Bad**  🔴
+
+```
+ const { language } = store.getState()?.globalStateReducer?.globalState;
+```
+
+ <br />
+
+**Good**  ✅
+
+```
+const { language } = useSelector((state: RootState) => state?.globalStateReducer?.globalState);
+```
+
+
+
